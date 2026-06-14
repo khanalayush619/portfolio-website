@@ -1,0 +1,1262 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Website</title>
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
+
+    <link rel="stylesheet" href="src/output.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body
+    class="scroll-smooth bg-bg-light text-primary-text-light dark:bg-bg-dark dark:text-primary-text-dark"
+  >
+    <!-- navbar section -->
+    <header class="fixed top-0 left-0 w-full bg-bg-light dark:bg-bg-dark z-50">
+      <div class="container mx-auto px-6 lg:px-12">
+        <nav class="flex items-center justify-between h-16">
+          <!-- left -->
+          <div class="relative w-16 h-16">
+            <img
+              src="logos/nav_logo_light.svg"
+              alt="Ayush Khanal"
+              class="w-16 h-16 absolute transition-opacity duration-500 opacity-100 dark:opacity-0"
+            />
+            <img
+              src="logos/nav_logo_dark.svg"
+              alt=""
+              class="w-16 h-16 absolute transition-opacity duration-500 opacity-0 dark:opacity-100"
+              aria-hidden="true"
+            />
+          </div>
+
+          <!-- right -->
+          <div class="flex justify-center gap-10">
+            <div
+              class="dropdown-menu hidden absolute top-16 left-0 w-full bg-bg-light dark:bg-bg-dark z-40 flex flex-col items-center justify-center py-2 font-semibold md:flex md:static md:flex-row md:bg-transparent md:z-auto"
+            >
+              <ul
+                class="flex flex-col items-center gap-10 md:flex-row md:justify-center"
+              >
+                <li>
+                  <a
+                    href="#home"
+                    class="nav-link border-b-2 border-transparent hover:border-primary-blue-light dark:hover:border-primary-blue-dark cursor-pointer transition"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#about"
+                    class="nav-link border-b-2 border-transparent hover:border-primary-blue-light dark:hover:border-primary-blue-dark cursor-pointer transition"
+                    >About</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#services"
+                    class="nav-link border-b-2 border-transparent hover:border-primary-blue-light dark:hover:border-primary-blue-dark cursor-pointer transition"
+                    >Services</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#projects"
+                    class="nav-link border-b-2 border-transparent hover:border-primary-blue-light dark:hover:border-primary-blue-dark cursor-pointer transition"
+                    >Projects</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#skill"
+                    class="nav-link border-b-2 border-transparent hover:border-primary-blue-light dark:hover:border-primary-blue-dark cursor-pointer transition"
+                  >
+                    Skills</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#contact"
+                    class="nav-link border-b-2 border-transparent hover:border-primary-blue-light dark:hover:border-primary-blue-dark cursor-pointer transition"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <!-- Theme toggle -->
+            <button
+              id="themeToggle"
+              aria-label="Toggle dark mode"
+              class="relative w-14 h-8 rounded-full bg-slate-200 dark:bg-slate-800 border-none cursor-pointer shrink-0 transition-colors duration-400"
+            >
+              <!-- Sliding knob -->
+              <span
+                class="absolute top-1 left-0.75 w-6 h-6 rounded-full bg-white dark:bg-slate-700 shadow-sm pointer-events-none translate-x-0 dark:translate-x-7 transition-transform duration-400 ease-[cubic-bezier(0.34,1.56,0.64,1)]"
+              ></span>
+            </button>
+
+            <div class="toggle-button md:hidden hover:cursor-pointer">
+              <span class="material-symbols-outlined"> menu </span>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-6 lg:px-12 pt-16 space-y-4">
+      <!-- HERO SECTION -->
+      <section
+        id="home"
+        class="min-h-dvh flex flex-col lg:flex-row justify-between items-center gap-16"
+      >
+        <!-- left -->
+        <div class="space-y-6">
+          <div>
+            <span
+              class="rounded-2xl bg-primary-blue-light/20 dark:bg-primary-blue-dark/20 text-hover-light dark:text-primary-blue-dark text-sm font-bold px-3 py-1"
+              >Hello, I'm</span
+            >
+          </div>
+          <div class="text-4xl font-bold">
+            <span class="">Ayush</span>
+            <span class="text-primary-blue-light dark:text-primary-blue-dark"
+              >Khanal</span
+            >
+          </div>
+          <p class="text-2xl font-bold">
+            I build fast, responsive, and visually refined web experiences.
+          </p>
+          <p
+            class="text-secondary-text-light dark:text-secondary-text-dark text-[16px] font-semibold max-w-xl"
+          >
+            I'm a Frontend Developer with a passion for crafting clean,
+            performant, and user-centred web interfaces. I transform ideas and
+            designs into seamless digital experiences with precision, purpose,
+            and attention to every detail.
+          </p>
+          <div class="flex flex-col gap-4 lg:flex-row w-full">
+            <a
+              href="#projects"
+              class="border-none text-center text-white font-medium rounded-sm bg-primary-blue-light px-4 py-2 hover:bg-hover-light transition inline-block"
+            >
+              View My Work
+            </a>
+            <a
+              href="#contact"
+              class="border-2 text-center border-border-light dark:border-border-dark font-semibold rounded-sm px-4 py-2 hover:border-cyan-accent-light dark:hover:border-cyan-accent-dark hover:bg-white dark:hover:bg-white/5 transition inline-block"
+              >Contact Me</a
+            >
+          </div>
+          <div class="flex gap-6 justify-center lg:justify-start">
+            <!-- Facebook -->
+            <a href="https://facebook.com/ayusa.khanala.522223/"
+              ><i
+                class="fa-brands fa-facebook fa-xl hover:-translate-y-2 transition-transform duration-1000"
+              ></i
+            ></a>
+
+            <!-- Instagram -->
+            <a href="https://instagram.com/ayushkhanal_06"
+              ><i
+                class="fa-brands fa-instagram fa-xl hover:-translate-y-2 transition-transform duration-1000"
+              ></i
+            ></a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/khanalayush"
+              ><i
+                class="fa-brands fa-github fa-xl hover:-translate-y-2 transition-transform duration-1000"
+              ></i
+            ></a>
+
+            <!-- Linkdein -->
+            <a href="https://www.linkedin.com/in/ayush-khanal-aa8397344/"
+              ><i
+                class="fa-brands fa-linkedin fa-xl hover:-translate-y-2 transition-transform duration-1000"
+              ></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- right -->
+        <div class="relative">
+          <!-- GLOW -->
+          <div
+            class="absolute inset-0 bg-highlight dark:bg-glow blur-3xl rounded-full opacity-100 dark:opacity-30"
+          ></div>
+          <!-- IMAGE -->
+          <img
+            src="images/portfolio_image.png"
+            alt="portfolio_image"
+            class="relative w-87.5 rounded-full shadow-[0_0_50px_rgba(34, 211, 238, 0.35)]"
+          />
+        </div>
+      </section>
+
+      <hr class="border-border-light dark:border-border-dark mb-6" />
+
+      <!-- ABOUT  SECTION-->
+      <section
+        id="about"
+        class="min-h-dvh flex flex-col lg:flex-row justify-between items-center gap-16"
+      >
+        <!-- left -->
+        <div class="space-y-6">
+          <div>
+            <span
+              class="rounded-2xl bg-primary-blue-light/20 dark:bg-primary-blue-dark/20 text-hover-light dark:text-primary-blue-dark text-sm font-bold px-3 py-1"
+              >About Me</span
+            >
+          </div>
+          <p class="text-2xl font-bold">
+            Designing Products That People
+            <span class="text-primary-blue-light dark:text-primary-blue-dark"
+              >Trust</span
+            >
+          </p>
+          <p
+            class="text-secondary-text-light dark:text-secondary-text-dark font-semibold max-w-xl"
+          >
+            I'm Ayush Khanal, a dedicated Frontend Developer based in Nepal. I
+            specialise in building responsive, accessible, and high-performance
+            web applications using modern technologies and best practices. My
+            work is guided by a commitment to clean code, throughful design, and
+            an exceptional end-user experience.
+          </p>
+          <div class="flex flex-col gap-4 lg:flex-row">
+            <a
+              href="#services"
+              class="border-none text-center text-white font-medium rounded-sm bg-primary-blue-light px-4 py-2 hover:bg-hover-light transition inline-block"
+            >
+              Learn More
+            </a>
+
+            <!-- CV download -->
+            <a
+              href="#"
+              download
+              class="inline-block text-center border-2 border-primary-blue-light dark:border-primary-blue-dark text-primary-blue-light dark:text-primary-blue-dark font-medium rounded-sm px-4 py-2 hover:bg-primary-blue-light hover:text-white dark:hover:bg-primary-blue-dark dark:hover:text-white transition"
+            >
+              Download CV
+            </a>
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2">
+          <div
+            class="bg-white border dark:bg-card-dark border-border-light dark:border-border-dark rounded-xl p-6 shadow-md hover:shadow-lg transition duration-300"
+          >
+            <!-- right:Education -->
+            <h2
+              class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-4"
+            >
+              Education
+            </h2>
+
+            <div class="border-l-4 border-blue-600 pl-4 mb-6">
+              <h3
+                class="text-lg font-semibold text-gray-900 dark:text-gray-100"
+              >
+                Bachelor in Computer Engineering
+              </h3>
+              <p class="text-gray-700 dark:text-gray-300">Pokhara University</p>
+              <p class="text-sm text-gray-500">2022 – Present</p>
+              <p class="mt-2 text-gray-600 dark:text-gray-400">
+                Focused on Web Development, AI Systems, Software Engineering,
+                and Embedded Systems Projects.
+              </p>
+            </div>
+
+            <!-- Academic Journey -->
+            <h2 class="text-xl font-bold text-gray-900 dark:text-gray-100 mb-4">
+              My <span class="text-blue-600">Academic Journey</span>
+            </h2>
+
+            <div class="space-y-6">
+              <!-- BCA -->
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h3
+                  class="text-lg font-semibold text-gray-900 dark:text-gray-100"
+                >
+                  Bachelor in Computer Engineering (BoCE)
+                </h3>
+                <p class="text-gray-700 dark:text-gray-300">
+                  Pokhara University · Pokhara, Nepal
+                </p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">
+                  2022 – Present
+                </p>
+              </div>
+
+              <!-- +2 Science -->
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h3
+                  class="text-lg font-semibold text-gray-900 dark:text-gray-100"
+                >
+                  +2 Science (Physics, Chemistry, Math, Computer Science)
+                </h3>
+                <p class="text-gray-700 dark:text-gray-300">
+                  Srijana Secondary School · Sawagriya, Pokhara
+                </p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">
+                  2020 – 2022
+                </p>
+              </div>
+
+              <!-- SEE -->
+              <div class="border-l-4 border-blue-500 pl-4">
+                <h3
+                  class="text-lg font-semibold text-gray-900 dark:text-gray-100"
+                >
+                  Secondary Education Examination (SEE)
+                </h3>
+                <p class="text-gray-700 dark:text-gray-300">
+                  Kanchenjunga Secondary Boarding School · Kotre, Tanahun
+                </p>
+                <p class="text-sm text-gray-500 dark:text-gray-400">
+                  Completed 2020
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="border-border-light dark:border-border-dark mb-6" />
+
+      <!-- SERVICES SECTION -->
+      <section
+        id="services"
+        class="min-h-dvh flex flex-col lg:flex-row justify-between items-center gap-16"
+      >
+        <!-- left -->
+        <div class="lg:w-1/2 space-y-6">
+          <div>
+            <span
+              class="rounded-2xl bg-primary-blue-light/20 dark:bg-primary-blue-dark/20 text-hover-light dark:text-primary-blue-dark text-sm font-bold px-3 py-1"
+              >What I Do</span
+            >
+          </div>
+          <p class="text-2xl font-bold">
+            Services |
+            <span class="text-primary-blue-light dark:text-primary-blue-dark"
+              >Offer</span
+            >
+          </p>
+          <p
+            class="text-secondary-text-light dark:text-secondary-text-dark font-semibold max-w-xl"
+          >
+            I provide end-to-end web development services tailored to the needs
+            of individuals, startups, and businesses looking to establish or
+            elevate their digital presence.
+          </p>
+          <a
+            href="#projects"
+            class="border-none text-white font-medium rounded-sm bg-primary-blue-light px-4 py-2 hover:bg-hover-light transition"
+          >
+            Learn More
+          </a>
+        </div>
+
+        <!-- right -->
+        <div class="grid gap-6 lg:grid-cols-1 lg:w-1/2">
+          <!-- Service 1 -->
+          <div
+            class="p-4 shadow-md rounded-md bg-white dark:bg-card-dark transition-transform duration-300 hover:-translate-y-2"
+          >
+            <h3 class="text-xl font-bold">Frontend Development</h3>
+            <p
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+            >
+              I build modern, responsive, and cross-browser-compatible web
+              interfaces using React, Next.js, and Tailwind CSS. Every project
+              is developed with performance, scalability, and maintainability in
+              mind.
+            </p>
+          </div>
+          <!-- Service 2 -->
+          <div
+            class="p-4 shadow-md rounded-md bg-white dark:bg-card-dark transition-transform duration-300 hover:-translate-y-2"
+          >
+            <h3 class="text-xl font-bold">Responsive Web Design</h3>
+            <p
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+            >
+              I ensure every website looks and functions flawlessly across all
+              devices and screen sizes from mobile phones to large desktop
+              displays delivering a consistent and polished experience for every
+              user.
+            </p>
+          </div>
+          <!-- Service 3 -->
+          <div
+            class="p-4 shadow-md rounded-md bg-white dark:bg-card-dark transition-transform duration-300 hover:-translate-y-2"
+          >
+            <h3 class="text-xl font-bold">UI Implementation from Figma</h3>
+            <p
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+            >
+              I convert Figma designs and wireframes into pixel-perfect,
+              interactive web interfaces with meticulous attention to spacing,
+              typography, and visual hierarchy preserving the designer's
+              original intent.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <hr class="border-border-light dark:border-border-dark mb-6" />
+
+      <!-- PROJECTS SECTION -->
+      <section
+        id="projects"
+        class="min-h-dvh flex-col justify-center items-center lg:flex-row lg:grow space-y-6"
+      >
+        <div>
+          <span
+            class="rounded-2xl bg-primary-blue-light/20 dark:bg-primary-blue-dark/20 text-hover-light dark:text-primary-blue-dark text-sm font-bold px-3 py-1"
+            >My Work</span
+          >
+        </div>
+        <h2 class="text-2xl font-bold">
+          Feature
+          <span class="text-primary-blue-light dark:text-primary-blue-dark"
+            >Projects</span
+          >
+        </h2>
+
+        <!-- Project Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- Project 1 -->
+          <div
+            class="relative bg-white dark:bg-card-dark shadow-md rounded-lg p-4 group"
+          >
+            <img
+              src="projects/Portfolio Website.png"
+              alt="Portfolio Website"
+              class="w-full object-cover rounded-md"
+              loading="lazy"
+            />
+            <p
+              class="mt-2 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark"
+            >
+              Portfolio Website
+            </p>
+
+            <!-- Info button -->
+            <button
+              onclick="toggleDetail(this)"
+              aria-label="View project details"
+              class="absolute bottom-3 right-3 w-7 h-7 rounded-full bg-primary-blue-light text-white flex items-center justify-center opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity duration-300 hover:bg-hover-light z-10"
+            >
+              <i class="fa-solid fa-info text-xs" aria-hidden="true"></i>
+            </button>
+
+            <!-- Detail overlay -->
+            <div
+              class="detail-panel absolute inset-0 rounded-lg bg-white/95 dark:bg-card-dark/95 p-5 flex flex-col justify-between opacity-0 pointer-events-none transition-opacity duration-300 z-20"
+            >
+              <div>
+                <h3
+                  class="text-base font-bold text-primary-text-light dark:text-primary-text-dark mb-2"
+                >
+                  Portfolio Website
+                </h3>
+                <p
+                  class="text-sm text-secondary-text-light dark:text-secondary-text-dark leading-relaxed"
+                >
+                  A personal portfolio built with HTML, Tailwind CSS, and
+                  vanilla JS. Features dark mode, smooth scroll, and responsive
+                  layout.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-3">
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                  >
+                    HTML
+                  </span>
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                  >
+                    Tailwind CSS
+                  </span>
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                  >
+                    JavaScript
+                  </span>
+                </div>
+              </div>
+              <div class="flex gap-3 mt-4">
+                <a
+                  href="https://github.com/your-repo"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-1.5 text-xs font-semibold text-primary-blue-light dark:text-primary-blue-dark hover:underline"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a
+                  href="https://your-live-link.com"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-1.5 text-xs font-semibold text-primary-blue-light dark:text-primary-blue-dark hover:underline"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                  Live
+                </a>
+              </div>
+              <!-- Close button -->
+              <button
+                onclick="
+                  toggleDetail(
+                    this.closest('.detail-panel').previousElementSibling,
+                  )
+                "
+                aria-label="Close details"
+                class="absolute top-3 right-3 w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors"
+              >
+                <i
+                  class="fa-solid fa-xmark text-xs text-primary-text-light dark:text-primary-text-dark"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div
+            class="relative bg-white dark:bg-card-dark shadow-md rounded-lg p-4 group"
+          >
+            <img
+              src="projects/Weather App.png"
+              alt="Weather Forecast App"
+              class="w-full object-cover rounded-md"
+              loading="lazy"
+            />
+            <p
+              class="mt-2 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark"
+            >
+              Weather Forecast App
+            </p>
+            <button
+              onclick="toggleDetail(this)"
+              aria-label="View project details"
+              class="absolute bottom-3 right-3 w-7 h-7 rounded-full bg-primary-blue-light text-white flex items-center justify-center opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity duration-300 hover:bg-hover-light z-10"
+            >
+              <i class="fa-solid fa-info text-xs" aria-hidden="true"></i>
+            </button>
+            <div
+              class="detail-panel absolute inset-0 rounded-lg bg-white/95 dark:bg-card-dark/95 p-5 flex flex-col justify-between opacity-0 pointer-events-none transition-opacity duration-300 z-20"
+            >
+              <div>
+                <h3
+                  class="text-base font-bold text-primary-text-light dark:text-primary-text-dark mb-2"
+                >
+                  Weather Forecast App
+                </h3>
+                <p
+                  class="text-sm text-secondary-text-light dark:text-secondary-text-dark leading-relaxed"
+                >
+                  Fetches real-time weather data from OpenWeatherMap API. Shows
+                  temperature, humidity, and 4-day forecast.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-3">
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                    >JavaScript</span
+                  >
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                    >REST API</span
+                  >
+                </div>
+              </div>
+              <div class="flex gap-3 mt-4">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-1.5 text-xs font-semibold text-primary-blue-light dark:text-primary-blue-dark hover:underline"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-1.5 text-xs font-semibold text-primary-blue-light dark:text-primary-blue-dark hover:underline"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                  Live
+                </a>
+              </div>
+              <button
+                onclick="
+                  toggleDetail(
+                    this.closest('.detail-panel').previousElementSibling,
+                  )
+                "
+                aria-label="Close details"
+                class="absolute top-3 right-3 w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors"
+              >
+                <i
+                  class="fa-solid fa-xmark text-xs text-primary-text-light dark:text-primary-text-dark"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div
+            class="relative bg-white dark:bg-card-dark shadow-md rounded-lg p-4 group"
+          >
+            <img
+              src="projects/Smart Calculator.png"
+              alt="Smart Calculator"
+              class="w-full object-cover rounded-md"
+              loading="lazy"
+            />
+            <p
+              class="mt-2 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark"
+            >
+              Smart Calculator
+            </p>
+            <button
+              onclick="toggleDetail(this)"
+              aria-label="View project details"
+              class="absolute bottom-3 right-3 w-7 h-7 rounded-full bg-primary-blue-light text-white flex items-center justify-center opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-opacity duration-300 hover:bg-hover-light z-10"
+            >
+              <i class="fa-solid fa-info text-xs" aria-hidden="true"></i>
+            </button>
+            <div
+              class="detail-panel absolute inset-0 rounded-lg bg-white/95 dark:bg-card-dark/95 p-5 flex flex-col justify-between opacity-0 pointer-events-none transition-opacity duration-300 z-20"
+            >
+              <div>
+                <h3
+                  class="text-base font-bold text-primary-text-light dark:text-primary-text-dark mb-2"
+                >
+                  Smart Calculator
+                </h3>
+                <p
+                  class="text-sm text-secondary-text-light dark:text-secondary-text-dark leading-relaxed"
+                >
+                  A fully functional calculator with expression parsing,
+                  keyboard support, and history log.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-3">
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                    >HTML</span
+                  >
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                    >CSS</span
+                  >
+                  <span
+                    class="text-xs font-semibold px-2 py-1 rounded-full bg-primary-blue-light/10 text-primary-blue-light dark:bg-primary-blue-dark/10 dark:text-primary-blue-dark"
+                    >JavaScript</span
+                  >
+                </div>
+              </div>
+              <div class="flex gap-3 mt-4">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-1.5 text-xs font-semibold text-primary-blue-light dark:text-primary-blue-dark hover:underline"
+                >
+                  <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="flex items-center gap-1.5 text-xs font-semibold text-primary-blue-light dark:text-primary-blue-dark hover:underline"
+                >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square"
+                    aria-hidden="true"
+                  ></i>
+                  Live
+                </a>
+              </div>
+              <button
+                onclick="
+                  toggleDetail(
+                    this.closest('.detail-panel').previousElementSibling,
+                  )
+                "
+                aria-label="Close details"
+                class="absolute top-3 right-3 w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors"
+              >
+                <i
+                  class="fa-solid fa-xmark text-xs text-primary-text-light dark:text-primary-text-dark"
+                  aria-hidden="true"
+                ></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hidden Projects -->
+        <div
+          id="moreProjects"
+          class="grid grid-cols-1 lg:grid-cols-3 gap-6 hidden"
+        >
+          <div class="bg-white dark:bg-card-dark shadow-md rounded-lg p-4">
+            <img
+              src="project4.png"
+              alt="Project 4"
+              class="w-full h-40 object-cover rounded-md"
+            />
+            <p
+              class="mt-2 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark"
+            >
+              Project 4
+            </p>
+          </div>
+          <div class="bg-white dark:bg-card-dark shadow-md rounded-lg p-4">
+            <img
+              src="project5.png"
+              alt="Project 5"
+              class="w-full h-40 object-cover rounded-md"
+            />
+            <p
+              class="mt-2 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark"
+            >
+              Project 5
+            </p>
+          </div>
+          <div class="bg-white dark:bg-card-dark shadow-md rounded-lg p-4">
+            <img
+              src="project6.png"
+              alt="Project 6"
+              class="w-full h-40 object-cover rounded-md"
+            />
+            <p
+              class="mt-2 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark"
+            >
+              Project 6
+            </p>
+          </div>
+        </div>
+
+        <!-- View More Button -->
+        <div class="mt-6 text-center">
+          <button
+            onclick="
+              document.getElementById('moreProjects').classList.toggle('hidden')
+            "
+            class="px-6 py-2 bg-cyan-500 text-white font-semibold rounded-md hover:bg-cyan-600 transition-colors"
+          >
+            View More
+          </button>
+        </div>
+      </section>
+
+      <hr class="border-border-light dark:border-border-dark mb-6" />
+
+      <section id="skill" class="min-h-dvh space-y-6">
+        <div class="space-y-6">
+          <div>
+            <span
+              class="rounded-2xl bg-primary-blue-light/20 dark:bg-primary-blue-dark/20 text-hover-light dark:text-primary-blue-dark text-sm font-bold px-3 py-1"
+              >Skills</span
+            >
+          </div>
+          <p class="text-2xl font-bold">
+            What I <span class="text-primary-blue-light">Work With</span>
+          </p>
+
+          <div class="grid grid-rows-2 grid-cols-3 lg:flex lg:grow gap-4">
+            <div
+              class="flex-1 border-2 border-border-light dark:border-border-dark rounded-lg bg-card-light dark:bg-card-dark px-4 py-2 flex flex-col items-center hover:border-cyan-400 hover:scale-105 transition"
+            >
+              <i class="fab fa-html5 text-4xl text-orange-600"></i>
+              <span class="mt-2 text-sm font-semibold">HTML</span>
+            </div>
+            <div
+              class="flex-1 border-2 border-border-light dark:border-border-dark rounded-lg bg-card-light dark:bg-card-dark px-4 py-2 flex flex-col items-center hover:border-cyan-400 hover:scale-105 transition"
+            >
+              <i class="fab fa-css3-alt text-4xl text-blue-600"></i>
+              <span class="mt-2 text-sm font-semibold">CSS</span>
+            </div>
+            <div
+              class="flex-1 border-2 border-border-light dark:border-border-dark rounded-lg bg-card-light dark:bg-card-dark px-4 py-2 flex flex-col items-center hover:border-cyan-400 hover:scale-105 transition"
+            >
+              <i class="fab fa-js text-4xl text-yellow-400"></i>
+              <span class="mt-2 text-sm font-semibold">JavaScript</span>
+            </div>
+            <div
+              class="flex-1 border-2 border-border-light dark:border-border-dark rounded-lg bg-card-light dark:bg-card-dark px-4 py-2 flex flex-col items-center hover:border-cyan-400 hover:scale-105 transition"
+            >
+              <i class="fab fa-python text-4xl text-blue-500"></i>
+              <span class="mt-2 text-sm font-semibold">Python</span>
+            </div>
+            <div
+              class="flex-1 border-2 border-border-light dark:border-border-dark rounded-lg bg-card-light dark:bg-card-dark px-4 py-2 flex flex-col items-center hover:border-cyan-400 hover:scale-105 transition"
+            >
+              <i class="fab fa-css3-alt text-4xl" style="color: #38bdf8"></i>
+              <span class="mt-2 text-sm font-semibold text-nowrap"
+                >Tailwind CSS</span
+              >
+            </div>
+            <div
+              class="flex-1 border-2 border-border-light dark:border-border-dark rounded-lg bg-card-light dark:bg-card-dark px-4 py-2 flex flex-col items-center hover:border-cyan-400 hover:scale-105 transition"
+            >
+              <i class="fab fa-figma text-4xl text-pink-500"></i>
+              <span class="mt-2 text-sm font-semibold">Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- CERTIFICATE SECTION -->
+        <div class="flex flex-col gap-6">
+          <h2 class="text-2xl font-bold">Certificates</h2>
+
+          <!-- Outer mask -->
+          <div
+            class="relative overflow-hidden mask[linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
+          >
+            <!-- Scrolling track -->
+            <div
+              class="flex gap-6 w-max animate-marquee hover:[animation-play-state:paused]"
+            >
+              <!-- Original set -->
+              <div
+                class="cert-card w-72 shrink-0 bg-white dark:bg-card-dark shadow-md rounded-lg p-4 cursor-pointer transition-transform duration-300"
+                onclick="openCert(this)"
+              >
+                <img
+                  src="certificates/cloud_devops_certificate.jpg"
+                  alt="Cloud and DevOps"
+                  loading="lazy"
+                  class="w-full h-44 object-contain rounded-md bg-slate-50 dark:bg-slate-800"
+                />
+                <p
+                  class="mt-3 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark text-center"
+                >
+                  Cloud and DevOps
+                </p>
+              </div>
+
+              <div
+                class="cert-card w-72 shrink-0 bg-white dark:bg-card-dark shadow-md rounded-lg p-4 cursor-pointer transition-transform duration-300"
+                onclick="openCert(this)"
+              >
+                <img
+                  src="certificates/git_github_certificate.jpg"
+                  alt="Git and GitHub"
+                  loading="lazy"
+                  class="w-full h-44 object-contain rounded-md bg-slate-50 dark:bg-slate-800"
+                />
+                <p
+                  class="mt-3 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark text-center"
+                >
+                  Git and GitHub
+                </p>
+              </div>
+
+              <div
+                class="cert-card w-72 shrink-0 bg-white dark:bg-card-dark shadow-md rounded-lg p-4 cursor-pointer transition-transform duration-300"
+                onclick="openCert(this)"
+              >
+                <img
+                  src="certificates/mindluster_certificate.png"
+                  alt="HTML and CSS Animation"
+                  loading="lazy"
+                  class="w-full h-44 object-contain rounded-md bg-slate-50 dark:bg-slate-800"
+                />
+                <p
+                  class="mt-3 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark text-center"
+                >
+                  HTML and CSS Animation for Beginners
+                </p>
+              </div>
+
+              <!-- Duplicated set -->
+              <div
+                aria-hidden="true"
+                class="cert-card w-72 shrink-0 bg-white dark:bg-card-dark shadow-md rounded-lg p-4 cursor-pointer transition-transform duration-300"
+                onclick="openCert(this)"
+              >
+                <img
+                  src="certificates/cloud_devops_certificate.jpg"
+                  alt=""
+                  loading="lazy"
+                  class="w-full h-44 object-contain rounded-md bg-slate-50 dark:bg-slate-800"
+                />
+                <p
+                  class="mt-3 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark text-center"
+                >
+                  Cloud and DevOps
+                </p>
+              </div>
+
+              <div
+                aria-hidden="true"
+                class="cert-card w-72 shrink-0 bg-white dark:bg-card-dark shadow-md rounded-lg p-4 cursor-pointer transition-transform duration-300"
+                onclick="openCert(this)"
+              >
+                <img
+                  src="certificates/git_github_certificate.jpg"
+                  alt=""
+                  loading="lazy"
+                  class="w-full h-44 object-contain rounded-md bg-slate-50 dark:bg-slate-800"
+                />
+                <p
+                  class="mt-3 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark text-center"
+                >
+                  Git and GitHub
+                </p>
+              </div>
+
+              <div
+                aria-hidden="true"
+                class="cert-card w-72 shrink-0 bg-white dark:bg-card-dark shadow-md rounded-lg p-4 cursor-pointer transition-transform duration-300"
+                onclick="openCert(this)"
+              >
+                <img
+                  src="certificates/mindluster_certificate.png"
+                  alt=""
+                  loading="lazy"
+                  class="w-full h-44 object-contain rounded-md bg-slate-50 dark:bg-slate-800"
+                />
+                <p
+                  class="mt-3 text-sm font-semibold text-secondary-text-light dark:text-secondary-text-dark text-center"
+                >
+                  HTML and CSS Animation for Beginners
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FULLSCREEN CERT OVERLAY — placed outside section so nothing clips it -->
+        <div
+          id="certOverlay"
+          class="fixed inset-0 z-50 flex items-center justify-center p-6 bg-black/70 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"
+          onclick="closeCert()"
+        >
+          <div
+            class="relative bg-white dark:bg-card-dark rounded-2xl shadow-2xl w-full max-w-2xl p-6 scale-90 transition-transform duration-300"
+            id="certOverlayCard"
+            onclick="event.stopPropagation()"
+          >
+            <!-- Close button -->
+            <button
+              onclick="closeCert()"
+              aria-label="Close certificate"
+              class="absolute top-3 right-3 w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-700 flex items-center justify-center hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors"
+            >
+              <i
+                class="fa-solid fa-xmark text-sm text-primary-text-light dark:text-primary-text-dark"
+                aria-hidden="true"
+              ></i>
+            </button>
+
+            <!-- Certificate image — full size -->
+            <img
+              id="certOverlayImg"
+              src=""
+              alt=""
+              class="w-full rounded-lg object-contain max-h-[70vh]"
+            />
+
+            <!-- Certificate title -->
+            <p
+              id="certOverlayTitle"
+              class="mt-4 text-center text-base font-semibold text-primary-text-light dark:text-primary-text-dark"
+            ></p>
+          </div>
+        </div>
+      </section>
+
+      <hr class="border-border-light dark:border-border-dark mb-6" />
+
+      <!-- CONTACTME SECTION -->
+      <section
+        id="contact"
+        class="min-h-dvh flex flex-col lg:flex-row justify-between items-center gap-16"
+      >
+        <div class="lg:w-1/2 space-y-6">
+          <div>
+            <span
+              class="rounded-2xl bg-primary-blue-light/20 dark:bg-primary-blue-dark/20 text-hover-light dark:text-primary-blue-dark text-sm font-bold px-3 py-1"
+              >Get In Touch</span
+            >
+          </div>
+          <p class="text-2xl font-bold">
+            Let's
+            <span class="text-primary-blue-light dark:text-primary-blue-dark"
+              >Work Together</span
+            >
+          </p>
+          <p
+            class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+          >
+            Have a project in mind, a question to ask, or simply want to say
+            hello? I am always open to meaningful conversations and new
+            opportunities. Fill in the form or reach me directly through any of
+            the channels listed — I typically respond within 24 hours.
+          </p>
+          <div
+            class="bg-white dark:bg-card-dark border-2 border-border-light dark:border-border-dark rounded-md py-4 px-6 hover:shadow-[0_0_20px_4px_var(--color-highlight)] dark:hover:shadow-[0_0_20px_4px_var(--color-glow)] transition-shadow"
+          >
+            <h3
+              class="text-primary-text-light dark:text-primary-text-dark text-lg font-semibold"
+            >
+              Contact Number
+            </h3>
+            <span
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+              >+977 9866050866</span
+            >
+          </div>
+          <div
+            class="bg-white dark:bg-card-dark border-2 border-border-light dark:border-border-dark rounded-md py-4 px-6 hover:shadow-[0_0_20px_4px_var(--color-highlight)] dark:hover:shadow-[0_0_20px_4px_var(--color-glow)] transition-shadow"
+          >
+            <h3
+              class="text-primary-text-light dark:text-primary-text-dark text-lg font-semibold"
+            >
+              Email
+            </h3>
+            <a
+              href="mailto:khanalayush@gmail.com"
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold hover:text-primary-blue-light"
+            >
+              khanalayush619@gmail.com
+            </a>
+          </div>
+          <div
+            class="bg-white dark:bg-card-dark border-2 border-border-light dark:border-border-dark rounded-md py-4 px-6 hover:shadow-[0_0_20px_4px_var(--color-highlight)] dark:hover:shadow-[0_0_20px_4px_var(--color-glow)] transition-shadow"
+          >
+            <h3
+              class="text-primary-text-light dark:text-primary-text-dark text-lg font-semibold"
+            >
+              Location
+            </h3>
+            <span
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+              >Shuklagandaki-2, Kotre, Tanahun
+              <br />
+              Gandaki Province, Nepal</span
+            >
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2">
+          <form id="contactForm" class="flex flex-col gap-4 w-full">
+            <label
+              for="contactName"
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+              >Your Name</label
+            >
+            <input
+              type="text"
+              name="name"
+              id="contactName"
+              class="outline-none text-secondary-text-light dark:text-secondary-text-dark border-b-2 border-b-border-light dark:border-b-border-dark bg-white px-6 dark:bg-card-dark py-2 focus:border-b-cyan-accent-light"
+              required
+            />
+
+            <label
+              for="contactEmail"
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+              >Your Email</label
+            >
+            <input
+              type="email"
+              name="email"
+              id="contactEmail"
+              class="outline-none text-secondary-text-light dark:text-secondary-text-dark border-b-2 border-b-border-light dark:border-b-border-dark border-transparent bg-white dark:bg-card-dark px-6 py-2 focus:border-b-cyan-accent-light"
+              required
+            />
+
+            <label
+              for="contactSubject"
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+              >Subject</label
+            >
+            <input
+              type="text"
+              name="subject"
+              id="contactSubject"
+              class="outline-none text-secondary-text-light dark:text-secondary-text-dark border-b-2 border-b-border-light dark:border-b-border-dark border-transparent bg-white dark:bg-card-dark px-6 py-2 focus:border-b-cyan-accent-light"
+              required
+            />
+
+            <label
+              for="contactMessage"
+              class="text-secondary-text-light dark:text-secondary-text-dark font-semibold"
+              >Message</label
+            >
+            <textarea
+              id="contactMessage"
+              name="message"
+              placeholder="Enter your message..."
+              rows="5"
+              class="outline-none text-secondary-text-light dark:text-secondary-text-dark border-b-2 border-b-border-light dark:border-b-border-dark bg-white dark:bg-card-dark px-6 py-2 focus:border-b-cyan-accent-light resize-none"
+            ></textarea>
+
+            <input
+              type="text"
+              id="contactHoney"
+              name="_honey"
+              tabindex="-1"
+              autocomplete="off"
+              aria-hidden="true"
+              style="display: none"
+            />
+            
+            <button
+              type="submit"
+              class="bg-primary-blue-light text-white font-medium border-none rounded-lg py-3 hover:bg-hover-light disabled:opacity-60 disabled:cursor-not-allowed transition"
+            >
+              Send Message
+            </button>
+            <!-- formStatus appear here -->
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <hr
+      class="border-secondary-text-light dark:text-secondary-text-dark mb-6 mt-12"
+    />
+
+    <!-- FOOTER -->
+    <footer class="container mx-auto px-6 lg:px-12 py-6">
+      <!-- Top Row: Logo + Tagline | Nav Links -->
+      <div
+        class="flex flex-col lg:flex-row justify-between items-start gap-10 mb-10"
+      >
+        <!-- Logo & Tagline -->
+        <div class="max-w-sm">
+          <div class="relative mb-4 w-fit">
+            <!-- Relative: gives the parent its height -->
+            <img
+              src="logos/footer_logo_light.svg"
+              alt="Ayush Khanal"
+              class="h-10 relative transition-all duration-500 ease-in-out opacity-100 scale-100 dark:opacity-0 dark:scale-95"
+            />
+            <!-- Absolute: sits on top, same size -->
+            <img
+              src="logos/footer_logo_dark.svg"
+              alt=""
+              aria-hidden="true"
+              class="h-10 absolute inset-0 transition-all duration-500 ease-in-out opacity-0 scale-95 dark:opacity-100 dark:scale-100"
+            />
+          </div>
+          <p
+            class="text-sm text-secondary-text-light dark:text-secondary-text-dark leading-relaxed"
+          >
+            Building clean, fast, and purposeful web experiences one line of
+            code at a time.
+          </p>
+        </div>
+
+        <!-- Nav Links -->
+        <nav
+          class="flex flex-wrap gap-3 text-sm text-secondary-text-light dark:text-secondary-text-dark"
+        >
+          <a
+            href="#home"
+            class="hover:text-primary-blue-light transition-colors"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="hover:text-primary-blue-light transition-colors"
+            >About</a
+          >
+          <a
+            href="#services"
+            class="hover:text-primary-blue-light transition-colors"
+            >Services</a
+          >
+          <a
+            href="#projects"
+            class="hover:text-primary-blue-light transition-colors"
+            >Projects</a
+          >
+          <a
+            href="#skill"
+            class="hover:text-primary-blue-light transition-colors"
+            >Skills</a
+          >
+          <a
+            href="#contact"
+            class="hover:text-primary-blue-light transition-colors"
+            >Contact</a
+          >
+        </nav>
+      </div>
+
+      <!-- Divider -->
+      <hr class="border-border-light dark:border-border-dark mb-6" />
+
+      <!-- Bottom Row: Copyright | Social Icons -->
+      <div class="flex flex-col lg:flex-row justify-between items-center gap-4">
+        <!-- Copyright -->
+        <p
+          class="text-sm text-secondary-text-light dark:text-secondary-text-dark text-center lg:text-left"
+        >
+          © 2026 Ayush Khanal. All rights reserved.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="flex gap-6 justify-center lg:justify-start">
+          <!-- Facebook -->
+          <a href="https://facebook.com/ayusa.khanala.522223/"
+            ><i
+              class="fa-brands fa-facebook fa-xl text-secondary-text-light dark:text-secondary-text-dark hover:text-primary-text-light dark:hover:text-primary-text-dark transition"
+            ></i
+          ></a>
+
+          <!-- Instagram -->
+          <a href="https://instagram.com/ayushkhanal_06"
+            ><i
+              class="fa-brands fa-instagram fa-xl text-secondary-text-light dark:text-secondary-text-dark hover:text-primary-text-light dark:hover:text-primary-text-dark transition"
+            ></i
+          ></a>
+
+          <!-- GitHub -->
+          <a href="https://github.com/khanalayush"
+            ><i
+              class="fa-brands fa-github fa-xl text-secondary-text-light dark:text-secondary-text-dark hover:text-primary-text-light dark:hover:text-primary-text-dark transition"
+            ></i
+          ></a>
+
+          <!-- Linkdein -->
+          <a href="https://www.linkedin.com/in/ayush-khanal-aa8397344/"
+            ><i
+              class="fa-brands fa-linkedin fa-xl text-secondary-text-light dark:text-secondary-text-dark hover:text-primary-text-light dark:hover:text-primary-text-dark transition"
+            ></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
